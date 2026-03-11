@@ -9,7 +9,7 @@ int main () {
     char tentativa[10];                   // Onde a entrada do usuário vai
     int tentativas = 0;                   // Contador de erros
 
-    //entradas  
+    // entradas  
 
     while (tentativas < 3) { 
       printf(" Digite a senha: "); 
