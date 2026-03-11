@@ -1,0 +1,1 @@
+# 02_verificador_senha_c_estruturadedados
